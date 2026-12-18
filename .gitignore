@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.harness_sessions/
+.harness_kb.db
+*.sarif
